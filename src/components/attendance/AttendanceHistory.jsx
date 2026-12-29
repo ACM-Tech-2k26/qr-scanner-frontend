@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 const API_URL = (
-    import.meta.env.VITE_API_URL || "https://qr-check-in-check-out.onrender.com"
+    import.meta.env.VITE_API_URL
 ).replace(/\/+$/, "");
 
 const REQUEST_TIMEOUT_MS = 10000;

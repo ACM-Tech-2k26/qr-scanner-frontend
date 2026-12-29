@@ -2,7 +2,7 @@
 
 // Backend address (set VITE_API_URL in .env; falls back to local backend).
 // A slash at the end is removed so a request never goes to "//stats".
-const API_URL = (import.meta.env.VITE_API_URL || "https://qr-check-in-check-out.onrender.com").replace(/\/+$/, "");
+const API_URL = (import.meta.env.VITE_API_URL).replace(/\/+$/, "");
 
 // Give up on a request after this many milliseconds
 const REQUEST_TIMEOUT_MS = 10000;
