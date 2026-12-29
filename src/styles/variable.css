@@ -1,0 +1,21 @@
+:root {
+    --primary: #123B7A;
+    --accent: #2878E5;
+  
+    --background: #F4F7FC;
+    --surface: #FFFFFF;
+  
+    --success: #16A36A;
+    --danger: #DC3545;
+    --warning: #F5A623;
+  
+    --text: #17233C;
+    --text-secondary: #64748B;
+  
+    --border: #DCE5F2;
+  
+    --sidebar-width: 250px;
+    --navbar-height: 70px;
+  
+    --radius: 10px;
+  }
